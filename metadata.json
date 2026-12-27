@@ -1,0 +1,8 @@
+{
+  "name": "Calculator app",
+  "description": "Precision standard and scientific calculator with live expression preview, calculation history tape, and offline unit converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

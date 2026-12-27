@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Calc</string>
+
+    <!-- Actions & Top Bar -->
+    <string name="action_history">History</string>
+    <string name="action_scientific">Scientific</string>
+    <string name="action_converter">Converter</string>
+    <string name="action_theme">Theme</string>
+    <string name="action_copy">Copy result</string>
+    <string name="action_backspace">Backspace</string>
+    <string name="action_clear_history">Clear all</string>
+    <string name="action_close">Close</string>
+    <string name="action_swap_units">Swap units</string>
+    <string name="action_delete_entry">Delete entry</string>
+    <string name="action_haptics">Haptic feedback</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_paste_result">Use result</string>
+
+    <!-- Angle modes -->
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+
+    <!-- Theme labels -->
+    <string name="theme_system">System theme</string>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">Calculation History</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your solved expressions will appear here for quick recall.</string>
+    <string name="history_hint">Tap any item to reuse</string>
+
+    <!-- Converter Sheet -->
+    <string name="converter_title">Unit Converter</string>
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+
+    <!-- Feedback -->
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="result_label">Result</string>
+    <string name="expression_placeholder">0</string>
+
+    <!-- Errors -->
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid">Invalid expression</string>
+    <string name="error_domain">Domain error</string>
+    <string name="error_overflow">Value out of range</string>
+
+    <!-- Keypad Accessibility -->
+    <string name="key_clear">All clear</string>
+    <string name="key_parens">Parentheses</string>
+    <string name="key_percent">Percent</string>
+    <string name="key_divide">Divide</string>
+    <string name="key_multiply">Multiply</string>
+    <string name="key_subtract">Subtract</string>
+    <string name="key_add">Add</string>
+    <string name="key_equals">Equals</string>
+    <string name="key_toggle_sign">Toggle sign</string>
+    <string name="key_decimal">Decimal point</string>
+    <string name="key_inverse">Inverse functions</string>
+    <string name="key_power">Power</string>
+    <string name="key_sqrt">Square root</string>
+    <string name="key_square">Square</string>
+    <string name="key_factorial">Factorial</string>
+    <string name="key_reciprocal">Reciprocal</string>
+    <string name="key_pi">Pi constant</string>
+    <string name="key_euler">Euler number</string>
+</resources>
